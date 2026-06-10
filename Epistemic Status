@@ -1,0 +1,76 @@
+# Epistemic Status
+
+This file is the public face of the Echoform ledger. It exists so that the repository cannot
+present its successes without also presenting its failures. Under EEP-1, reporting negative
+results in full is non-negotiable: a framework that documents only its confirmations is
+advocacy, not science.
+
+Last synced to the Unified Echoform Ledger: **May 2026**.
+
+## Tier scale
+
+| Tier | Meaning |
+|---|---|
+| Tier 1 | Empirically supported / publish-ready: coherent, ≥1 independent validation, defined falsifiability, replication-quality documentation. |
+| Tier 2 | Theoretically strong / pre-validation: coherent, plausible predictions, falsification paths identified but **not yet executed**. |
+| Tier 3 | Conceptual / symbolically active: scaffolding for higher-tier work, may lack formal testability. |
+| Tier F | Foundational: architectural primitives the rest depends on. |
+
+## Validated (Tier 1)
+
+| ID | Test | Result |
+|---|---|---|
+| EMP-01 | U(1) winding-number quantization (4×4) | MCMC ↔ exact ↔ Villain agree to 4 d.p. Zero error. |
+| EMP-02 | Causal bound, local iterative solver | `v_max = 1/√2`; continuum limit `v_max = 1`. |
+| EMP-03 | MOND `a₀ = π/2` as topological threshold | Sin-Laplacian singular surface coincides with MOND transition (20×20). |
+| EMP-04 | SU(2) Newton convergence on group manifold | det deviation < 1e-13; analytic vs FD Jacobian to 3.7e-6. |
+| EMP-05 | Perihelion precession from constraint Jacobian | ~97% of GR. No metric tensor used. |
+| EMP-06 | Light deflection from null constraint | GR/Newton ≈ 2.008 (~0.4%). |
+| EMP-07 | Metric–Jacobian coincidence at `S_max = 4` | `g_tt → 0` ∧ `σ_min → 0` simultaneously. |
+| EMP-08 | Robustness battery (P1–P4) | 2 predicted failures + 2 predicted survivals, all confirmed. |
+| EMP-09 | SU(3) Visionfall confirmation | `σ_min(J)` collapse to 2.72e-11 at α=1. Derived manifold dimension = **128** = `dim(G)×(18−rank)`. |
+| EMP-10 | Z₃ sector cost asymmetry | CV ≈ 6.75%; sector ordering as recorded. Baryogenesis *candidate*. |
+
+> **On 128 vs 136 (resolved).** What the lattice *derives* is **128** — the dimension of the
+> flat-connection constraint surface (256 total DOF − 128 plaquette-flatness constraints),
+> fitting `dim(G)×(18−rank(G))` across U(1)=17, SU(2)=51, SU(3)=128. The value **136** is what
+> the H-0002 fine-structure coincidence *requires* (136 + 1 = 137). 136 is not arbitrary — it
+> is the gauge-invariant count (256 − 120 gauge-orbit directions) — but it is a different object
+> from the derived dimension, and it is not what the computation produces. The honest statement
+> is therefore: **128 is derived; 136 is what was needed for α⁻¹ = 137.** Since the derived
+> dimension is 128 and 128 + 1 = 129, the 137 coincidence does not hold on the derived quantity.
+> See H-0002 below.
+
+## Pre-validation hypotheses (Tier 2 — NOT validated)
+
+- **H-0001-CCP** — Constraint-Chaos-Perception. Matter as coarse-grained encoding of Z₃
+  configurations beyond observer Jacobian resolution. Coherent; maps onto Part 10. Falsifier:
+  exactly-equal Z₃ sector costs under proper instanton treatment.
+- **H-0002-FSC** — `α⁻¹ ≈ dim(manifold) + dim(observer) = 137`. **Impacted by the 128/136
+  resolution above.** The coincidence requires the manifold dimension to be 136, but the value
+  the lattice derives is 128 (128 + 1 = 129). 136 is the gauge-invariant count rather than the
+  derived flat-connection dimension, so the 137 result does not hold on the derived quantity.
+  The only way to keep 136 is to define "the manifold" as the gauge-modded space — which is
+  exactly what this hypothesis's own falsifier **F2** flags as gauge-dependent and therefore
+  not physically meaningful. Status: **137 coincidence retired in its current form**; held open
+  only pending a rigorous gauge-invariant-space argument that survives F2.
+- **H-0003-CMC** — Mass as constraint-maintenance cost. Falsifier: summed cost fails to
+  reproduce baryon mass ratios to order-unity.
+
+## Open / in-progress
+
+- SPARC galactic rotation curves — re-derivation from emergent-geodesic formalism required
+  before any new fit; criteria to be pre-registered.
+- JWST high-z / Hubble clock-drift — toy model only; sign-direction question unresolved.
+- Double-slit V(K) visibility — needs operational observer-complexity measure.
+- NSRL-018 EEG — single-session result needs pre-registered replication.
+
+## Negative results (reported in full)
+
+| ID | Test | Outcome |
+|---|---|---|
+| NEG-01 | Direct search for α ≈ 1/137 in flat U(1) ratios | No ratio reproduced 1/137. Indirect SU(3) route is now the active hypothesis. |
+| NEG-02 | Three galactic-specific dark-matter predictions | Shown to be **fitting artifacts**, not predictions. Retired. Test surface shifted to quantum measurement. |
+| NEG-03 | Senescence framing of cosmological f(z) drift | Operational test returned the wrong sign (enhancement, not suppression). Framing being replaced. |
+
+These are not buried. They are the reason to trust the Tier 1 entries above.
