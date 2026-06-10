@@ -58,12 +58,15 @@ Five minimal assumptions, nothing else:
 | Perihelion precession | ~97% of GR, from the constraint Jacobian alone | Tier 1 |
 | Light deflection | GR/Newton ratio ≈ 2.008 (~99.6% of GR) | Tier 1 |
 | Metric–Jacobian coincidence | `g_tt → 0` and `σ_min(J) → 0` coincide at `S_max = 4` | Tier 1 |
-| SU(3) + Z₃ sector asymmetry | sector costs unequal (CV ≈ 6.75%); a baryogenesis *candidate* | Tier 1 result, Tier 2 interpretation |
+| SU(3) + Z₃ sector asymmetry | derived manifold dim = 128; sector costs unequal (CV ≈ 6.75%); a baryogenesis *candidate* | Tier 1 result, Tier 2 interpretation |
 
 Three pre-validation hypotheses (H-0001-CCP, H-0002-FSC, H-0003-CMC) build on these results.
 They are **Tier 2 — not validated** — and are documented as hypotheses, not findings, in
-`EPISTEMIC_STATUS.md`. In particular the fine-structure-constant pattern (H-0002) is a
-*pattern with a non-back-fit direction*, not a derivation.
+`EPISTEMIC_STATUS.md`. In particular the fine-structure-constant result (H-0002, `α⁻¹ = 137`)
+is currently **retired in its current form**: it needs the SU(3) manifold dimension to be 136,
+but the value the lattice actually derives is 128. See the 128-vs-136 note in
+`EPISTEMIC_STATUS.md` for why — short version: 128 is what was derived, 136 is what the
+coincidence needed.
 
 ## Known limitations (load-bearing — not footnotes)
 
